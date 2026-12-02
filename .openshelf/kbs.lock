@@ -14,5 +14,5 @@ kbs:
     uid: 01a19d3e-896e-7574-9552-2b14463fbf0a
   awesome-kb-embedded-security:
     source: github:hexsecs/awesome-kb-embedded-security
-    commit: 3b7e19a5b3b249fa0837f3954455e534b9a4bd91
+    commit: c2b4b71fd911799676db5890e258c8129f429b72
     uid: 01a19d3d-d083-75b7-98dc-d8e7a7d34f0e
