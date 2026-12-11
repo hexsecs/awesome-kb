@@ -2,7 +2,7 @@ openshelf: '1.7'
 kbs:
   awesome-kb-automotive-security:
     source: github:hexsecs/awesome-kb-automotive-security
-    commit: fa5c7f1340c3cb7fe659fd43080fc08ecac87662
+    commit: 8b6dcd606004dfc1f057c9f248d7598cb4782cd3
     uid: 01a19d3c-a651-7a1e-8f1d-8ddf81de845f
   awesome-kb-security:
     source: github:hexsecs/awesome-kb-security
